@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 650" width="1280" height="650" font-family="'Inter Tight','Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Geospatial Rice Mapping: system architecture</title><desc id="d">Rice or not rice at a point in Thailand, from a radar image and an optical image of the same place.</desc>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="8.5" markerHeight="8.5" orient="auto"><path d="M1 1.4L9 5L1 8.6z" fill="#34454e"/></marker><marker id="aw" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="8.5" markerHeight="8.5" orient="auto"><path d="M1 1.4L9 5L1 8.6z" fill="#c9541f"/></marker></defs>
+<rect x="0.5" y="0.5" width="1279" height="649" rx="16" fill="#eef2f4" stroke="#cfd9dd"/>
+<text x="36" y="48" font-size="12.5" font-weight="600" letter-spacing="2.2" fill="#c9541f">SYSTEM ARCHITECTURE</text>
+<text x="36" y="82" font-size="30" font-weight="700" letter-spacing="-0.6" fill="#10171b">Geospatial Rice Mapping</text>
+<text x="408.0599999999999" y="82" font-size="15.5" fill="#5b6b73">Rice or not rice at a point in Thailand, from a radar image and an optical image of the same place.</text>
+<line x1="36" y1="96" x2="1244" y2="96" stroke="#10171b" stroke-width="1.4"/>
+<rect x="36.0" y="120" width="264.5" height="411.0" rx="10" fill="#f8fafb" stroke="#cfd9dd"/>
+<text x="50.0" y="149" font-size="12.5" letter-spacing="1.6"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">01</tspan><tspan dx="9" font-weight="700" fill="#10171b">DATA</tspan></text>
+<line x1="50.0" y1="161" x2="286.5" y2="161" stroke="#cfd9dd"/>
+<rect x="350.5" y="120" width="264.5" height="411.0" rx="10" fill="#f8fafb" stroke="#cfd9dd"/>
+<text x="364.5" y="149" font-size="12.5" letter-spacing="1.6"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">02</tspan><tspan dx="9" font-weight="700" fill="#10171b">INPUT</tspan></text>
+<line x1="364.5" y1="161" x2="601.0" y2="161" stroke="#cfd9dd"/>
+<rect x="665.0" y="120" width="264.5" height="411.0" rx="10" fill="#f8fafb" stroke="#cfd9dd"/>
+<text x="679.0" y="149" font-size="12.5" letter-spacing="1.6"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">03</tspan><tspan dx="9" font-weight="700" fill="#10171b">DUAL-STREAM MODEL</tspan></text>
+<line x1="679.0" y1="161" x2="915.5" y2="161" stroke="#cfd9dd"/>
+<rect x="979.5" y="120" width="264.5" height="411.0" rx="10" fill="#f8fafb" stroke="#cfd9dd"/>
+<text x="993.5" y="149" font-size="12.5" letter-spacing="1.6"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">04</tspan><tspan dx="9" font-weight="700" fill="#10171b">FUSION AND OUTPUT</tspan></text>
+<line x1="993.5" y1="161" x2="1230.0" y2="161" stroke="#cfd9dd"/>
+<path d="M168.2 299.0 L168.2 279.0" fill="none" stroke="#34454e" stroke-width="1.6" stroke-dasharray="6 5" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M168.2 398.0 L168.2 418.0" fill="none" stroke="#34454e" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M286.5 229.5 L318.5 229.5 Q325.5 229.5 325.5 236.5 L325.5 282.0 Q325.5 289.0 332.5 289.0 L364.5 289.0" fill="none" stroke="#34454e" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M482.8 329.0 L482.8 349.0" fill="none" stroke="#34454e" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M601.0 398.5 L633.0 398.5 Q640.0 398.5 640.0 391.5 L640.0 296.0 Q640.0 289.0 647.0 289.0 L679.0 289.0" fill="none" stroke="#34454e" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M601.0 398.5 L635.2 398.5 Q640.0 398.5 640.0 403.2 L640.0 403.2 Q640.0 408.0 644.8 408.0 L679.0 408.0" fill="none" stroke="#34454e" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M915.5 289.0 L947.5 289.0 Q954.5 289.0 954.5 282.0 L954.5 236.5 Q954.5 229.5 961.5 229.5 L993.5 229.5" fill="none" stroke="#34454e" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M915.5 408.0 L947.5 408.0 Q954.5 408.0 954.5 401.0 L954.5 236.5 Q954.5 229.5 961.5 229.5 L993.5 229.5" fill="none" stroke="#34454e" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M1111.8 279.0 L1111.8 299.0" fill="none" stroke="#34454e" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M286.5 467.5 L318.5 467.5 Q325.5 467.5 325.5 474.5 L325.5 540.0 Q325.5 547.0 332.5 547.0 L947.5 547.0 Q954.5 547.0 954.5 540.0 L954.5 473.5 Q954.5 466.5 961.5 466.5 L993.5 466.5" fill="none" stroke="#34454e" stroke-width="1.6" stroke-dasharray="6 5" stroke-linejoin="round" marker-end="url(#ar)"/>
+<rect x="50.0" y="180.0" width="236.5" height="99.0" rx="7" fill="#e3eaed" stroke="#9fb0b8" stroke-width="1.2"/>
+<rect x="59.0" y="191.0" width="3.5" height="77.0" rx="1.75" fill="#7d929c"/>
+<text x="73.0" y="215.0" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#10171b">Paired image chips</text>
+<text x="73.0" y="239.0" font-size="14.5" fill="#5b6b73">Sentinel-1 radar + Sentinel-2</text>
+<text x="73.0" y="258.0" font-size="14.5" fill="#5b6b73">optical</text>
+<rect x="50.0" y="299.0" width="236.5" height="99.0" rx="7" fill="#ffffff" stroke="#aebcc3" stroke-width="1.2"/>
+<rect x="59.0" y="310.0" width="3.5" height="77.0" rx="1.75" fill="#4d6672"/>
+<text x="73.0" y="334.0" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#10171b">Earth Engine sampler</text>
+<text x="73.0" y="358.0" font-size="14.5" fill="#5b6b73">4 regions, 200 random points</text>
+<text x="73.0" y="377.0" font-size="14.5" fill="#5b6b73">each</text>
+<rect x="50.0" y="418.0" width="236.5" height="99.0" rx="7" fill="#e3eaed" stroke="#9fb0b8" stroke-width="1.2"/>
+<rect x="59.0" y="429.0" width="3.5" height="77.0" rx="1.75" fill="#7d929c"/>
+<text x="73.0" y="453.0" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#10171b">Point feature table</text>
+<text x="73.0" y="477.0" font-size="14.5" fill="#5b6b73">S1, S2, MODIS, CHIRPS,</text>
+<text x="73.0" y="496.0" font-size="14.5" fill="#5b6b73">terrain, soil</text>
+<rect x="364.5" y="249.0" width="236.5" height="80.0" rx="7" fill="#ffffff" stroke="#aebcc3" stroke-width="1.2"/>
+<rect x="373.5" y="260.0" width="3.5" height="58.0" rx="1.75" fill="#4d6672"/>
+<text x="387.5" y="284.0" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#10171b">Train / validation split</text>
+<text x="387.5" y="308.0" font-size="14.5" fill="#5b6b73">640 / 160 points</text>
+<rect x="364.5" y="349.0" width="236.5" height="99.0" rx="7" fill="#ffffff" stroke="#aebcc3" stroke-width="1.2"/>
+<rect x="373.5" y="360.0" width="3.5" height="77.0" rx="1.75" fill="#4d6672"/>
+<text x="387.5" y="384.0" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#10171b">Paired dataset loader</text>
+<text x="387.5" y="408.0" font-size="14.5" fill="#5b6b73">same augmentation for both</text>
+<text x="387.5" y="427.0" font-size="14.5" fill="#5b6b73">images, 224 × 224</text>
+<rect x="679.0" y="239.5" width="236.5" height="99.0" rx="7" fill="#ffffff" stroke="#aebcc3" stroke-width="1.2"/>
+<rect x="688.0" y="250.5" width="3.5" height="77.0" rx="1.75" fill="#4d6672"/>
+<text x="702.0" y="274.5" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#10171b">Radar stream</text>
+<text x="702.0" y="298.5" font-size="14.5" fill="#5b6b73">EfficientNet-B0 + channel</text>
+<text x="702.0" y="317.5" font-size="14.5" fill="#5b6b73">attention</text>
+<rect x="679.0" y="358.5" width="236.5" height="99.0" rx="7" fill="#ffffff" stroke="#aebcc3" stroke-width="1.2"/>
+<rect x="688.0" y="369.5" width="3.5" height="77.0" rx="1.75" fill="#4d6672"/>
+<text x="702.0" y="393.5" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#10171b">Optical stream</text>
+<text x="702.0" y="417.5" font-size="14.5" fill="#5b6b73">EfficientNet-B0 + channel</text>
+<text x="702.0" y="436.5" font-size="14.5" fill="#5b6b73">attention</text>
+<rect x="993.5" y="180.0" width="236.5" height="99.0" rx="7" fill="#10171b" stroke="#10171b" stroke-width="1.2"/>
+<rect x="1002.5" y="191.0" width="3.5" height="77.0" rx="1.75" fill="#c9541f"/>
+<text x="1016.5" y="215.0" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#ffffff">Late fusion MLP</text>
+<text x="1016.5" y="239.0" font-size="14.5" fill="#b7c5cb">concatenate, 512 units,</text>
+<text x="1016.5" y="258.0" font-size="14.5" fill="#b7c5cb">dropout 0.5</text>
+<rect x="993.5" y="299.0" width="236.5" height="80.0" rx="7" fill="#fff6f0" stroke="#e2a988" stroke-width="1.2"/>
+<rect x="1002.5" y="310.0" width="3.5" height="58.0" rx="1.75" fill="#c9541f"/>
+<text x="1016.5" y="334.0" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#10171b">Rice / non-rice</text>
+<text x="1016.5" y="358.0" font-size="14.5" fill="#7a5a49">2 classes per point</text>
+<rect x="993.5" y="417.0" width="236.5" height="99.0" rx="7" fill="#ffffff" stroke="#aebcc3" stroke-width="1.2"/>
+<rect x="1002.5" y="428.0" width="3.5" height="77.0" rx="1.75" fill="#4d6672"/>
+<text x="1016.5" y="452.0" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#10171b">Classical baselines</text>
+<text x="1016.5" y="476.0" font-size="14.5" fill="#5b6b73">XGBoost, random forest,</text>
+<text x="1016.5" y="495.0" font-size="14.5" fill="#5b6b73">logistic regression</text>
+<line x1="36" y1="570" x2="1244" y2="570" stroke="#cfd9dd"/>
+<text x="36" y="606" font-size="15"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="19" font-weight="600" fill="#10171b">2 ×</tspan><tspan dx="8" fill="#5b6b73">EfficientNet-B0 encoders</tspan></text>
+<text x="278.256" y="606" font-size="15"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="19" font-weight="600" fill="#10171b">800</tspan><tspan dx="8" fill="#5b6b73">sampled points</tspan></text>
+<text x="462.3332" y="606" font-size="15"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="19" font-weight="600" fill="#10171b">224 × 224</tspan><tspan dx="8" fill="#5b6b73">input chips</tspan></text>
+<text x="1127.6" y="605" font-size="13.5" fill="#5b6b73">link not in the code</text>
+<path d="M1087.6 600.5 h30" stroke="#34454e" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#ar)"/>
+<text x="963.6" y="605" font-size="13.5" fill="#5b6b73">in this repository</text>
+<path d="M923.6 600.5 h30" stroke="#34454e" stroke-width="1.6" marker-end="url(#ar)"/>
+</svg>

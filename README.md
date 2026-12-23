@@ -6,21 +6,10 @@ The deep-learning path uses two EfficientNet-B0 encoders, channel attention, and
 
 ## Project structure
 
-```text
-Google Earth Engine ──> paired Sentinel-1 / Sentinel-2 image chips
-                                      │
-                    ┌─────────────────┴─────────────────┐
-                    │                                   │
-            EfficientNet-B0                      EfficientNet-B0
-            radar stream                         optical stream
-                    │                                   │
-             channel attention                    channel attention
-                    └─────────────────┬─────────────────┘
-                                      │
-                               late fusion + MLP
-                                      │
-                                rice / non-rice
-```
+![System architecture: Earth Engine data, a paired loader, a radar stream and an optical stream, late fusion, and classical baselines](docs/architecture.svg)
+
+Dashed arrows mark steps that are not in this repository's code: the image chips were exported outside it, and the
+classical baselines read a separately prepared feature table.
 
 ## Contributions
 
